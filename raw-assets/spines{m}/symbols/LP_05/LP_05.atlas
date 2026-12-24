@@ -1,0 +1,17 @@
+
+LP_05.webp
+size:1024,256
+filter:Linear,Linear
+base
+bounds:0,0,128,146
+base_outer_glow
+bounds:130,0,123,140
+base_part_1
+bounds:255,0,104,120
+skull
+bounds:361,0,70,94
+skull_depth
+bounds:433,0,70,94
+sparkle
+bounds:505,0,42,44
+offsets:0,1,43,46

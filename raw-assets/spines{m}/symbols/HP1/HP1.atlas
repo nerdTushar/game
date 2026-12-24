@@ -1,0 +1,349 @@
+
+HP1.png
+size: 1349, 396
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+back
+  rotate: false
+  xy: 308, 15
+  size: 178, 137
+  orig: 178, 137
+  offset: 0, 0
+  index: -1
+bg
+  rotate: false
+  xy: 275, 154
+  size: 241, 240
+  orig: 243, 242
+  offset: 1, 1
+  index: -1
+collar
+  rotate: false
+  xy: 1004, 67
+  size: 202, 174
+  orig: 202, 174
+  offset: 0, 0
+  index: -1
+depth
+  rotate: false
+  xy: 1145, 22
+  size: 50, 43
+  orig: 50, 43
+  offset: 0, 0
+  index: -1
+frame_back
+  rotate: true
+  xy: 761, 193
+  size: 17, 183
+  orig: 19, 185
+  offset: 1, 1
+  index: -1
+frame_front
+  rotate: false
+  xy: 2, 124
+  size: 271, 270
+  orig: 273, 272
+  offset: 1, 1
+  index: -1
+frame_front_glow
+  rotate: false
+  xy: 1004, 243
+  size: 243, 151
+  orig: 283, 167
+  offset: 16, 0
+  index: -1
+guitar_eye_glow
+  rotate: true
+  xy: 900, 70
+  size: 14, 13
+  orig: 15, 14
+  offset: 0, 1
+  index: -1
+guitar_l1
+  rotate: true
+  xy: 593, 2
+  size: 55, 97
+  orig: 55, 97
+  offset: 0, 0
+  index: -1
+guitar_l2
+  rotate: true
+  xy: 993, 11
+  size: 54, 99
+  orig: 54, 99
+  offset: 0, 0
+  index: -1
+guitar_l3
+  rotate: true
+  xy: 488, 2
+  size: 55, 103
+  orig: 55, 103
+  offset: 0, 0
+  index: -1
+guitar_l4
+  rotate: false
+  xy: 900, 86
+  size: 59, 105
+  orig: 59, 105
+  offset: 0, 0
+  index: -1
+guitar_mm
+  rotate: false
+  xy: 1208, 70
+  size: 135, 162
+  orig: 137, 164
+  offset: 1, 1
+  index: -1
+hair
+  rotate: false
+  xy: 755, 66
+  size: 143, 125
+  orig: 143, 125
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 148, 14
+  size: 108, 158
+  orig: 108, 158
+  offset: 0, 0
+  index: -1
+jacket
+  rotate: false
+  xy: 518, 59
+  size: 235, 136
+  orig: 235, 136
+  offset: 0, 0
+  index: -1
+left_ear
+  rotate: false
+  xy: 1197, 15
+  size: 30, 50
+  orig: 30, 50
+  offset: 0, 0
+  index: -1
+left_eyeball
+  rotate: true
+  xy: 275, 124
+  size: 28, 20
+  orig: 28, 20
+  offset: 0, 0
+  index: -1
+left_eyebrow
+  rotate: true
+  xy: 1325, 272
+  size: 40, 20
+  orig: 40, 20
+  offset: 0, 0
+  index: -1
+left_pupil
+  rotate: false
+  xy: 946, 198
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1
+left_shoulder_cone
+  rotate: false
+  xy: 692, 4
+  size: 49, 53
+  orig: 51, 55
+  offset: 1, 1
+  index: -1
+lower_mouth
+  rotate: false
+  xy: 1094, 15
+  size: 49, 50
+  orig: 49, 50
+  offset: 0, 0
+  index: -1
+lower_teeth
+  rotate: false
+  xy: 1311, 5
+  size: 26, 12
+  orig: 26, 12
+  offset: 0, 0
+  index: -1
+neck
+  rotate: false
+  xy: 1249, 234
+  size: 74, 160
+  orig: 74, 160
+  offset: 0, 0
+  index: -1
+palm
+  rotate: true
+  xy: 961, 117
+  size: 45, 37
+  orig: 45, 37
+  offset: 0, 0
+  index: -1
+rays_1a
+  rotate: false
+  xy: 761, 212
+  size: 241, 182
+  orig: 241, 182
+  offset: 0, 0
+  index: -1
+rays_2
+  rotate: false
+  xy: 518, 197
+  size: 241, 197
+  orig: 243, 200
+  offset: 1, 2
+  index: -1
+right_eyeball
+  rotate: false
+  xy: 488, 74
+  size: 23, 16
+  orig: 25, 18
+  offset: 1, 1
+  index: -1
+right_eyeball_ss
+  rotate: false
+  xy: 1145, 6
+  size: 24, 14
+  orig: 24, 14
+  offset: 0, 0
+  index: -1
+right_eyebrow
+  rotate: false
+  xy: 1094, 2
+  size: 28, 11
+  orig: 28, 11
+  offset: 0, 0
+  index: -1
+right_hand_
+  rotate: true
+  xy: 817, 5
+  size: 59, 96
+  orig: 59, 96
+  offset: 0, 0
+  index: -1
+right_hand_finger_1
+  rotate: true
+  xy: 1325, 363
+  size: 31, 22
+  orig: 31, 22
+  offset: 0, 0
+  index: -1
+right_hand_finger_1_shadow
+  rotate: false
+  xy: 1265, 35
+  size: 44, 33
+  orig: 44, 33
+  offset: 0, 0
+  index: -1
+right_hand_finger_2
+  rotate: true
+  xy: 488, 114
+  size: 38, 28
+  orig: 38, 28
+  offset: 0, 0
+  index: -1
+right_hand_finger_3
+  rotate: false
+  xy: 1229, 22
+  size: 34, 46
+  orig: 34, 46
+  offset: 0, 0
+  index: -1
+right_hand_finger_4
+  rotate: false
+  xy: 488, 92
+  size: 28, 20
+  orig: 28, 20
+  offset: 0, 0
+  index: -1
+right_hand_finger_4shadow
+  rotate: false
+  xy: 1265, 8
+  size: 44, 25
+  orig: 44, 25
+  offset: 0, 0
+  index: -1
+right_hand_finger_5
+  rotate: false
+  xy: 961, 86
+  size: 38, 29
+  orig: 38, 29
+  offset: 0, 0
+  index: -1
+right_hand_finger_6
+  rotate: false
+  xy: 1311, 38
+  size: 36, 30
+  orig: 36, 30
+  offset: 0, 0
+  index: -1
+right_hand_finger_7
+  rotate: false
+  xy: 1325, 252
+  size: 22, 18
+  orig: 22, 18
+  offset: 0, 0
+  index: -1
+right_hand_finger_8
+  rotate: true
+  xy: 961, 164
+  size: 46, 39
+  orig: 46, 39
+  offset: 0, 0
+  index: -1
+right_hand_shadow
+  rotate: false
+  xy: 148, 8
+  size: 40, 4
+  orig: 40, 4
+  offset: 0, 0
+  index: -1
+right_pupil
+  rotate: false
+  xy: 1325, 238
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+right_shoulder_cone
+  rotate: false
+  xy: 755, 2
+  size: 60, 62
+  orig: 62, 64
+  offset: 1, 1
+  index: -1
+shirt_collar
+  rotate: true
+  xy: 2, 2
+  size: 120, 144
+  orig: 120, 144
+  offset: 0, 0
+  index: -1
+star_particle
+  rotate: false
+  xy: 915, 4
+  size: 76, 80
+  orig: 76, 82
+  offset: 0, 2
+  index: -1
+tounge
+  rotate: false
+  xy: 488, 59
+  size: 21, 13
+  orig: 21, 13
+  offset: 0, 0
+  index: -1
+uper_mouth
+  rotate: true
+  xy: 1325, 314
+  size: 47, 20
+  orig: 47, 20
+  offset: 0, 0
+  index: -1
+uper_teeth
+  rotate: false
+  xy: 1311, 19
+  size: 32, 17
+  orig: 32, 17
+  offset: 0, 0
+  index: -1
